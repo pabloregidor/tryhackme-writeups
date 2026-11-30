@@ -2,7 +2,7 @@
 
 Learning-in-public journal of my journey through the TryHackMe SOC Level 1 path (Blue Team).
 
-- Path progress: 12/65 rooms completed.
+- Path progress: 21/65 rooms completed.
 - Writeups in this repo: 9 rooms + 5 challenges.
 - One writeup per room, published the same day I complete it.
 - No room answers or flags are posted — only concepts, methodology and commands.
