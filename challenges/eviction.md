@@ -1,4 +1,4 @@
-# Challenge: Eviction (24-11-2026)
+# Challenge: Eviction (2026-11-24)
 
 ## Incident summary
 

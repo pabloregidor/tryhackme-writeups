@@ -1,20 +1,18 @@
-# Challenge: Net sec challenge (28-11-2026)
+# Challenge: Net Sec Challenge (2026-11-28)
 
 ## Incident summary
-- This was a pentest room based in do a brute force attack to a previously scaned machine.
+
+- This was a pentest room: brute force against a machine I had scanned before.
 
 ## Investigation timeline
 
-- Step 1: I search the the net with nmap in search of open ports with nmap --open
-- Step 2: Then the room give me two ftp usernames and I used hydra to make a brute force attack with rockyou.txt
-- Step 3: Finally, I made a more sneaky scan with nmap -sF to evade IDS
+- Step 1: I searched the network with nmap --open looking for open ports.
+- Step 2: Then the room gave me two FTP usernames and I used hydra with rockyou.txt to brute force them.
+- Step 3: Finally, I made a sneakier scan with nmap -sF to evade the IDS.
 
 ## Indicators of Compromise (IoCs)
 
-| Type        | Value | Source                       |
-| ----------- | ----- | ---------------------------- |
-| user-agent  | ...   | connection logs              |
-| IP / domain | ...   | VirusTotal / Hybrid Analysis |
+- N/A — this is an offensive practice room against the room's own target, so there are no third-party IoCs to collect.
 
 ## MITRE ATT&CK mapping
 
@@ -29,5 +27,6 @@
 - **FTP service:** move to SFTP/FTPS and restrict access to trusted hosts.
 
 ## What was hard / What I learned
-- I got stuck in the last step a lot of time, thinking the solucion was changing the paquet interval to -T1 
-- This was a tools focused room that make me understand how to use them to get the information an attacker wants.
+
+- I got stuck on the last step for a long time, thinking the solution was changing the packet interval with -T1.
+- This was a tools-focused room that made me understand how to use them to get the information an attacker wants.
