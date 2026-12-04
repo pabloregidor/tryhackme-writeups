@@ -20,7 +20,16 @@ This room is CTI, not log analysis, so instead of artifacts the "indicators" are
 
 ## MITRE ATT&CK mapping
 
-- Spearphishing link, email accounts compromise, malicious file/link, PowerShell/cmd, registry run keys, rundll32, network sniffing, SMB admin shares, SharePoint and the proxies — the full attack chain of APT28, one technique per phase.
+- `T1566.002` — Phishing: Spearphishing Link (reconnaissance / initial access)
+- `T1586.002` — Compromise Accounts: Email Accounts
+- `T1204.001` / `T1204.002` — User Execution: Malicious Link / Malicious File
+- `T1059.001` / `T1059.003` — Command and Scripting Interpreter: PowerShell / Windows Command Shell
+- `T1547.001` — Boot or Logon Autostart Execution: Registry Run Keys
+- `T1218.011` — System Binary Proxy Execution: Rundll32
+- `T1040` — Network Sniffing (`tcpdump` on compromised host)
+- `T1021.002` — Remote Services: SMB/Windows Admin Shares
+- `T1213.002` — Data from Information Repositories: SharePoint
+- `T1090.002` / `T1090.003` — Proxy: External Proxy / Multi-hop Proxy
 
 ## Recommendations
 

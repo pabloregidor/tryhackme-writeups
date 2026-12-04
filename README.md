@@ -1,15 +1,23 @@
 # TryHackMe Writeups — SOC Level 1
 
-Learning-in-public journal of my journey through the TryHackMe SOC Level 1 path (Blue Team).
+Technical documentation of defensive security labs and incident-style investigations from the TryHackMe **SOC Level 1** path (Blue Team).
 
-- Path progress: 21/65 rooms completed.
-- Writeups in this repo: 10 rooms + 5 challenges.
-- One writeup per room, published the same day I complete it.
-- No room answers or flags are posted — only concepts, methodology and commands.
-- IoCs are defanged (`hxxp[://]`, `1.2[.]3[.]4`) and credentials are masked.
-- Templates I write against: [writeup](docs/writeup-template.md) · [challenge](docs/challenge-template.md).
+- **Scope:** 5 incident/challenge investigations + 10 core SOC & phishing lab writeups *(in progress)*.
+- **Policy:** No room answers or flags are published — only methodology, technical artifacts, MITRE ATT&CK mapping, and remediation guidance.
+- **Safety:** All IoCs are defanged (`hxxp[://]`, `1.2[.]3[.]4`) and credentials are masked.
+- **Templates:** [challenge](docs/challenge-template.md) · [room writeup](docs/writeup-template.md).
 
-## Rooms
+## Challenges (Incident Investigations)
+
+| # | Challenge | Focus | Key MITRE ATT&CK | Date | Writeup |
+|---|-----------|-------|------------------|------|---------|
+| 1 | Juicy Details | Log analysis (`access.log`, `auth.log`), brute force, SQLi | `T1595`, `T1110.001`, `T1190`, `T1005` | 2026-11-18 | [link](challenges/juicy-details.md) |
+| 2 | Summit | Pyramid of Pain layered detections (firewall, DNS, Sysmon, C2 beacon) | `T1562.001`, `T1071`, `T1074.001` | 2026-11-23 | [link](challenges/summit.md) |
+| 3 | Eviction | CTI profiling of APT28 using MITRE ATT&CK Navigator | `T1566.002`, `T1059`, `T1547.001`, `T1021.002` | 2026-11-24 | [link](challenges/eviction.md) |
+| 4 | H4cked | PCAP analysis, FTP brute force, PHP web shell & Reptile rootkit | `T1110`, `T1505.003`, `T1014` | 2026-11-16 | [link](challenges/h4cked.md) |
+| 5 | Net Sec Challenge | Offensive recon & FTP brute force analyzed from a defensive lens | `T1595`, `T1110.001`, `T1046` | 2026-11-28 | [link](challenges/net-sec-challenge.md) |
+
+## Rooms (SOC Level 1 Path)
 
 | # | Room | Module | Date | Writeup |
 |---|------|--------|------|---------|
@@ -24,26 +32,10 @@ Learning-in-public journal of my journey through the TryHackMe SOC Level 1 path 
 | 9 | Phishing Analysis Fundamentals | Phishing Analysis | 2026-11-30 | [link](rooms/soc-level-1/phishing-analysis/phishing-analysis-fundamentals.md) |
 | 10 | Phishing Emails in Action | Phishing Analysis | 2026-12-01 | [link](rooms/soc-level-1/phishing-analysis/phishing-emails-in-action.md) |
 
-*Writeups marked "retro" were reconstructed from memory of rooms completed before this repo existed.*
-
-## Challenges
-
-| # | Challenge | Date | Writeup |
-|---|-----------|------|---------|
-| 1 | H4cked | 2026-11-16 | [link](challenges/h4cked.md) |
-| 2 | Juicy Details | 2026-11-18 | [link](challenges/juicy-details.md) |
-| 3 | Summit | 2026-11-23 | [link](challenges/summit.md) |
-| 4 | Eviction | 2026-11-24 | [link](challenges/eviction.md) |
-| 5 | Net Sec Challenge | 2026-11-28 | [link](challenges/net-sec-challenge.md) |
-
 ## Structure
 
 ```
-rooms/soc-level-1/<module>/<room>.md
 challenges/<challenge>.md
+rooms/soc-level-1/<module>/<room>.md
 docs/            templates
 ```
-
-## What I concluded / Assumption I got wrong / What I still don't understand
-
-_(closing section of each writeup)_

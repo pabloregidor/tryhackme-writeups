@@ -31,5 +31,5 @@
 
 ## What was hard / What I learned
 
-- At the first time, i don't think about the use of console tools to search the things in the docs.
+- At first, I didn't think about using CLI tools (`grep`/`awk`) to query the log files efficiently.
 - I learnt how to look at the logs and what to look for in them.

@@ -26,7 +26,9 @@
 
 ## MITRE ATT&CK mapping
 
-- TA0005 defense evasion (disabling Windows Defender real-time protection), TA0011 command and control (the beacon), TA0009/TA0010 collection/exfiltration (the exfiltr8.log staging).
+- `TA0005` / `T1562.001` — Impair Defenses: Disable or Modify Tools (disabling Windows Defender real-time protection via registry).
+- `TA0011` / `T1071` — Application Layer Protocol (periodic 97-byte C2 beacon every 1800s).
+- `TA0009` / `T1074.001` — Data Staged: Local Data Staging (redirecting host enumeration output to `%temp%\exfiltr8.log` prior to exfiltration `TA0010`).
 
 ## Recommendations
 
@@ -35,5 +37,5 @@
 
 ## What was hard / What I learned
 
-- The tricky part was the beacon one, at first I was looking for an specific IP or port and the answer was the pattern (same size + same interval).
+- The tricky part was the beacon one, at first I was looking for a specific IP or port and the answer was the pattern (same size + same interval).
 - I learnt how the Pyramid of Pain works in practice, every block I made made the attacker spend more effort until detecting his TTPs made him give up.

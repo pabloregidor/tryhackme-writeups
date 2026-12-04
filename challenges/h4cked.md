@@ -21,9 +21,13 @@
 - T1505.003 — Web Shell — the uploaded shell.php in /var/www/html.
 - T1014 — Rootkit — the Reptile rootkit installed after the shell.
 
+## Recommendations
+
+- **FTP brute force:** disable unencrypted FTP in favor of SFTP/FTPS, enforce strong passwords, and apply rate limiting / account lockout on repeated failed logins.
+- **Web shell upload (`/var/www/html/shell.php`):** restrict write permissions in web root directories and disable PHP execution in upload paths where it is not required.
+- **Rootkit persistence (Reptile):** enable File Integrity Monitoring (FIM) and alert on unauthorized kernel module loads or unexpected files in web/system directories.
 
 ## What was hard / What I learned
 
-- Absolutely everything, this has been my first ever challenge room and I felt really confused.
-  I didn't know how to move, what to look for, what tool to use. On other hand, it was my first time using red team tools and doing something about the topic.
-- I think I was more focused on avoiding failure than on discovering the problem, because it was a safe environment. Still, I learned something about pentesting and about analysing packets to discover brute force attacks.
+- Being my first PCAP investigation, structuring the initial triage took time — specifically filtering FTP authentication traffic in Wireshark and tracing the uploaded PHP web shell.
+- I learned how attacker authentication attempts and file uploads look at the packet level, and why validating each hypothesis step by step matters more than rushing to conclusions.
