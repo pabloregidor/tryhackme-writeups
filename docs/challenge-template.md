@@ -1,29 +1,43 @@
-# Challenge: <name> (<date>)
+# Challenge: <name> (<YYYY-MM-DD>)
 
-## Incident summary
+| Field | Value |
+|-------|-------|
+| **Verdict** | True Positive / False Positive |
+| **Severity** | Low / Medium / High |
+| **Artifacts / Log Sources** | e.g., `access.log`, `Sysmon`, `PCAP`, email headers |
+| **Tools** | e.g., Splunk, Wireshark, `grep`/`awk`, CyberChef |
+| **Escalation** | No — closed at Tier 1 / Yes — escalated to Tier 2 / IR |
 
-- The alert: what triggered it (IDS rule, suspicious process, phish report...)
-- Verdict: true positive / false positive + one-line explanation.
+## Incident Summary
 
-## Investigation timeline
+- **Alert:** what triggered the investigation (SIEM rule, IDS alert, phishing report...).
+- **Summary:** 2–3 lines explaining what happened, affected host/user, and final verdict.
 
-- Step 1: filter/query I used (exact KQL/SPL/Lucene syntax) + what it showed.
-- Step 2: what I pivoted to next and why (field, indicator, sandbox...).
-- Each step: what I looked for -> what I found -> what decision it drove.
+## Investigation Timeline
+
+- **Step 1:** initial triage query/filter and what it revealed.
+- **Step 2:** pivot (field, indicator, Event ID, sandbox...) and what decision it drove.
+
+```text
+# Paste key commands, SPL/KQL queries, Wireshark filters, or Event IDs used
+```
 
 ## Indicators of Compromise (IoCs)
 
-| Type        | Value | Source                       |
-| ----------- | ----- | ---------------------------- |
-| user-agent  | ...   | connection logs              |
-| IP / domain | ...   | VirusTotal / Hybrid Analysis |
+| Type | Value (defanged) | Source | Notes |
+|------|------------------|--------|-------|
+| IP / Domain | `1.2[.]3[.]4` | e.g., `access.log` | ... |
+| Hash / File | ... | e.g., Sysmon Event ID 11 | ... |
 
-## MITRE ATT&CK mapping
+## MITRE ATT&CK Mapping
 
-- T-ID — technique name — the exact log evidence that matches it.
+- `TXXXX.XXX` — Technique Name — exact log or artifact evidence supporting it.
 
 ## Recommendations
 
-- What the SOC should block/detect going forward (rule, control, follow-up).
+- **Immediate Containment / Escalation:** action required now (isolate host, block IP/account, reset credentials, escalate).
+- **Detection & Hardening:** SIEM/Sigma rule, logging gap, or preventive control to prevent recurrence.
 
-## What was hard / What I learned
+## Lessons Learned
+
+- 1–3 concise technical takeaways from the investigation.

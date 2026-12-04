@@ -1,21 +1,24 @@
-# Room: <name> (<date>)
+# Room: <name> (<YYYY-MM-DD>)
 
 ## Objective
 
-What the room was about and what I was supposed to learn.
+- 1–2 lines summarizing what the room covers and the defensive skill practiced.
 
-## Key concepts
+## Key Concepts
 
-3-5 bullets, in my own words.
+- 3–5 concise bullets in your own words.
 
-## Tools / commands used
+## Commands, Queries & Artifacts
 
-Queries or commands that mattered (e.g. SPL/KQL syntax, filters).
+```text
+# Key SPL/KQL queries, CLI commands, Wireshark/tcpdump filters, Event IDs, or log paths
+```
 
-## What was hard
+## SOC Relevance & MITRE ATT&CK
 
-Where I got stuck and how I got out.
+- How this applies to Tier 1 alert triage or detection engineering.
+- `TXXXX.XXX` — Technique Name *(if applicable)*.
 
-## MITRE ATT&CK mapping (if any)
+## Lessons Learned
 
-## What I concluded / Assumption I got wrong / What I still don't understand
+- 1–3 concise takeaways (common pitfalls, edge cases, or assumptions corrected).
